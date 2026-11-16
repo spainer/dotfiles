@@ -143,3 +143,9 @@ export EDITOR=nvim
 export VISUAL=nvim
 alias vi=nvim
 
+# oMLX: CLI shim path begin
+case ":$PATH:" in
+  *":$HOME/.omlx/bin:"*) ;;
+  *) export PATH="$HOME/.omlx/bin:$PATH" ;;
+esac
+# oMLX: CLI shim path end
