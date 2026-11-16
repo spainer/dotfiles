@@ -1,0 +1,14 @@
+{
+  "zoom": 1,
+  "sounds": {
+    "enabled": true
+  },
+  "font": "FiraCode Nerd Font",
+  "font_size": 14,
+  "font_ligatures": false,
+  "telemetry": false,
+  "minimum_contrast": 1,
+  "appearance": "dark",
+  "ui_font": "FiraCode Nerd Font",
+  "font_weight": 400
+}

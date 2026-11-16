@@ -1,0 +1,7 @@
+{
+  "programs": {
+    "lazygit": { "run": ["lazygit"] },
+    "nvim": { "run": ["nvim"] },
+    "tuicr": { "name": "tuicr", "icon": "icons/git.svg", "tint": true, "run": ["tuicr"] }
+  }
+}
