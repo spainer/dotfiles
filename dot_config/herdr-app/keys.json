@@ -60,7 +60,6 @@
     "cmd-shift-g": {
       "command": "tab.new",
       "args": {
-        "name": "lazygit",
         "argv": [
           "lazygit"
         ]
@@ -69,7 +68,6 @@
     "cmd-shift-e": {
       "command": "tab.new",
       "args": {
-        "name": "nvim",
         "argv": [
           "nvim"
         ]
@@ -78,7 +76,6 @@
     "cmd-shift-r": {
       "command": "tab.new",
       "args": {
-        "name": "tuicr",
         "argv": [
           "tuicr"
         ]
@@ -87,7 +84,6 @@
     "cmd-shift-c": {
       "command": "tab.new",
       "args": {
-        "name": "Claude",
         "argv": [
           "claude"
         ]
