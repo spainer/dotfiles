@@ -164,7 +164,15 @@
           "size": {
             "px": 8
           },
-          "children": []
+          "children": [
+            {
+              "id": "space-toggle",
+              "type": "block",
+              "content": {
+                "mod": "space-toggle"
+              }
+            }
+          ]
         }
       ],
       "resizable": false
